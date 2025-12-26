@@ -2,10 +2,10 @@ package com.PicPay_Desafio.exception;
 
 import org.springframework.http.ProblemDetail;
 
-public class CusomerDataAlreadyExistsException extends PicPayexception {
+public class CustomerDataAlreadyExistsException extends PicPayexception {
 private final String detail;
 
-    public CusomerDataAlreadyExistsException(String detail) {
+    public CustomerDataAlreadyExistsException(String detail) {
         this.detail = detail;
     }
 
