@@ -1,6 +1,7 @@
 package com.PicPay_Desafio.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
 
 import java.math.BigDecimal;
 
@@ -39,6 +40,16 @@ public class Wallet {
         this.password = password;
         this.balance = balance;
         this.walletType = walletType;
+    }
+
+    public Wallet(String fullName, String cpfCnpj, String email, String password, WalletType walletType) {
+        this.fullName = fullName;
+        this.cpfCnpj = cpfCnpj;
+        this.email = email;
+        this.password = password;
+        this.walletType = walletType;
+    }
+    public Wallet() {
     }
 
     public Long getId() {

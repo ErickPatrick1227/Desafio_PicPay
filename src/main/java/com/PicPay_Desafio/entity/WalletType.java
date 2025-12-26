@@ -15,6 +15,9 @@ public class WalletType {
         this.id = id;
     }
 
+    public WalletType() {
+    }
+
     public Long getId() {
         return id;
     }
@@ -31,19 +34,21 @@ public class WalletType {
         this.description = description;
     }
 
-public enum Enum{
+    public enum Enum {
         USER(1L, "user"),
         MERCHANT(2L, "merchant");
 
-    Enum(Long id, String description) {
-    this.id = id;
-    this.description = description;
+        Enum(Long id, String description) {
+            this.id = id;
+            this.description = description;
+        }
+
+        private final Long id;
+        private final String description;
+
+        public WalletType get() {
+            return new WalletType(id, description);
+        }
     }
-
-    private final Long id;
-    private final String description;
-
-public WalletType get(){ return new WalletType(id, description);}
-}
 
 }
